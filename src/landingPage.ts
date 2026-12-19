@@ -53,7 +53,7 @@ footer{margin:64px 0 32px;padding-top:18px;border-top:2px solid var(--ink);displ
 
   <header class="hero">
     <div>
-      <h1>Paldo paldo <em>Hello Musume </em>Paldo paldo.</h1>
+      <h1>Paldo paldo <em>Hello honoss </em>Paldo paldo.</h1>
       <p class="lead">Festivals, gigs, food fairs, fun runs, and community drives from Hono to Hone. One request, clean data.</p>
       <div class="cta">
         <a class="btn" href="/events">Browse events</a>
