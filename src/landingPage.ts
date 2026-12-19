@@ -49,7 +49,7 @@ footer{margin:64px 0 32px;padding-top:18px;border-top:2px solid var(--ink);displ
 </head>
 <body>
 <div class="wrap">
-  <nav><div class="logo">Paldo si<i>.</i>Hono</div><span>Public API · v1</span></nav>
+  <nav><div class="logo">Paldo si<i>.</i>Honos</div><span>Public API · v1</span></nav>
 
   <header class="hero">
     <div>
